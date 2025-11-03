@@ -48,4 +48,4 @@
     <tr><td>Ponencia sobre epistemologías del sur</td><td>Epistemologías críticas</td><td>Investigación crítica</td><td>Virtual</td><td>✅</td><td>Ernesto Israel Santillán Anguiano</td><td>México</td></tr>
     <tr><td>Cotutoría educativa</td><td>Acompañamiento formativo</td><td>Diagnósticos participativos con metodología Comdeks</td><td>Virtual</td><td>✅</td><td>Emilia Cristina González Machado</td><td>México</td></tr>
     <tr><td>Clase en pre y posgrado</td><td>Docencia universitaria</td><td>Ecología política, filosofía ambiental, poscapitalismo</td><td>Virtual</td><td>✅</td><td>Omar Felipe Giraldo</td><td>México</td></tr>
-    <tr><td>Ponencia sobre educación neoliberal e intersubjetividad</td><td>Educación crítica</td><td>Educación neoliberal e intersubjetividad</td><td>Ambas</td><td>✅
+    <tr><td>Ponencia sobre educación neoliberal e intersubjetividad</td><td>Educación crítica</td><td>Educación neoliberal e intersubjetividad</td><td>Ambas</td><td>✅</td><td>Quetzalli Ocampo Quinto</td><td>México</td></tr>
