@@ -178,9 +178,7 @@
           <td></td>
           <td></td>
         </tr>
-      </tbody>
-    </table>
-  </div>
+      
 <tr>
   <td>Eric Chaves Ramírez</td>
   <td>Costa Rica</td>
@@ -297,6 +295,8 @@
   <td>10 am - 2 pm</td>
 </tr>
 
-
+</tbody>
+    </table>
+  </div>
 </body>
 </html>
