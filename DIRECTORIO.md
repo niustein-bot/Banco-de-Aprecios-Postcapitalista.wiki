@@ -181,6 +181,122 @@
       </tbody>
     </table>
   </div>
+<tr>
+  <td>Eric Chaves Ramírez</td>
+  <td>Costa Rica</td>
+  <td>chaveric@gmail.com</td>
+  <td>Mercadito Agroecológico Ramonense</td>
+  <td></td>
+  <td></td>
+  <td>WhatsApp, Telegram</td>
+  <td>(506) (8) 6308153</td>
+  <td>(506) (8) 630853</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Lunes, Martes, Miércoles, Jueves</td>
+  <td>Costa Rica (GMT-06:00)</td>
+  <td>4:00 pm - 7:00 pm</td>
+  <td>4:00 pm - 7:00 pm</td>
+  <td></td>
+  <td>4:00 pm - 7:00 pm</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Olivia Sylvester</td>
+  <td>Costa Rica</td>
+  <td>livsylvester@gmail.com</td>
+  <td>FRENASAPP/UPAZ</td>
+  <td></td>
+  <td></td>
+  <td>WhatsApp</td>
+  <td>(000) (506) 89986224</td>
+  <td>()</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Miércoles, Viernes, Sábado, Domingo</td>
+  <td>Costa Rica (GMT-06:00)</td>
+  <td></td>
+  <td></td>
+  <td>varia</td>
+  <td></td>
+  <td>varia</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Mar Daza Quintanilla</td>
+  <td>Perú</td>
+  <td>lamardanza@gmail.com</td>
+  <td>Alsakuy Agroecológica</td>
+  <td>Miradas Críticas al Territorio desde el Feminismo</td>
+  <td>Red de Sanación Comunitaria Hampinkusun</td>
+  <td>WhatsApp, Instagram, Otros</td>
+  <td>(51) (1) 952331496</td>
+  <td>()</td>
+  <td>lamardanza@gmail.com</td>
+  <td></td>
+  <td>Correo</td>
+  <td>Jueves, Sábado</td>
+  <td>Lima (GMT-05:00)</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>11 - 1 pm</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Nizarindandi Picasso Domínguez</td>
+  <td>México</td>
+  <td>picassoniza@gmail.com</td>
+  <td>Comunidad Multitrueke Mixiuhca</td>
+  <td>Casa de las Sábilas</td>
+  <td>Mujeres InterActuando</td>
+  <td>WhatsApp, Telegram</td>
+  <td>(551) 137-9384</td>
+  <td>(551) 137-9384</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>Martes, Jueves, Viernes</td>
+  <td>Mexico City (GMT-05:00)</td>
+  <td></td>
+  <td>17:00 a 20:00</td>
+  <td></td>
+  <td>17:00 a 20:00</td>
+  <td>17:00 a 20:00</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>María de Lourdes Sansores Cárdenas</td>
+  <td>México</td>
+  <td>lulu86_sc@hotmail.com</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>WhatsApp, Otros</td>
+  <td>(999) 275-6999</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>correo: lulu86_sc@hotmail.com</td>
+  <td>Domingo</td>
+  <td>Merida (GMT-05:00)</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>10 am - 2 pm</td>
+</tr>
+
 
 </body>
 </html>
